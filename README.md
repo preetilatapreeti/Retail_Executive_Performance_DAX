@@ -76,3 +76,17 @@ The interactive executive dashboard includes:
 ```bash
 git clone [https://github.com/your-username/Retail_executive_performance.git](https://github.com/your-username/Retail_executive_performance.git)  
 cd Retail_executive_performance
+
+## **Tools & Technologies**
+
+- Power BI — dashboards, visualization, and data modeling
+- Data modeling and analytics from CSV data
+- Git / GitHub — version control and repository management
+
+## **License**
+
+This project is intended for educational and portfolio use.
+
+## **Author**
+
+Preeti Lata
