@@ -74,7 +74,7 @@ The interactive executive dashboard includes:
 ### **Setup**
 
 ```bash
-git clone [https://github.com/your-username/Retail_executive_performance.git](https://github.com/your-username/Retail_executive_performance.git)  
+git clone [https://github.com/preetilatapreeti/Retail_executive_performance.git](https://github.com/preetilatapreeti/Retail_executive_performance.git)  
 cd Retail_executive_performance
 ```
 
